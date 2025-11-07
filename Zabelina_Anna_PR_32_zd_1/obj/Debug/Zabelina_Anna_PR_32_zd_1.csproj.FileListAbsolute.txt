@@ -1,0 +1,7 @@
+C:\Users\328-9\Desktop\Забелина Анна ПР-32\Zabelina_Anna_PR_32_zd_1\bin\Debug\Zabelina_Anna_PR_32_zd_1.exe.config
+C:\Users\328-9\Desktop\Забелина Анна ПР-32\Zabelina_Anna_PR_32_zd_1\bin\Debug\Zabelina_Anna_PR_32_zd_1.exe
+C:\Users\328-9\Desktop\Забелина Анна ПР-32\Zabelina_Anna_PR_32_zd_1\bin\Debug\Zabelina_Anna_PR_32_zd_1.pdb
+C:\Users\328-9\Desktop\Забелина Анна ПР-32\Zabelina_Anna_PR_32_zd_1\obj\Debug\Zabelina_Anna_PR_32_zd_1.csproj.AssemblyReference.cache
+C:\Users\328-9\Desktop\Забелина Анна ПР-32\Zabelina_Anna_PR_32_zd_1\obj\Debug\Zabelina_Anna_PR_32_zd_1.csproj.CoreCompileInputs.cache
+C:\Users\328-9\Desktop\Забелина Анна ПР-32\Zabelina_Anna_PR_32_zd_1\obj\Debug\Zabelina_Anna_PR_32_zd_1.exe
+C:\Users\328-9\Desktop\Забелина Анна ПР-32\Zabelina_Anna_PR_32_zd_1\obj\Debug\Zabelina_Anna_PR_32_zd_1.pdb
